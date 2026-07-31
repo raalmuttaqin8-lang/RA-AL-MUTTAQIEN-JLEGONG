@@ -2,7 +2,7 @@
 // URL GOOGLE APPS SCRIPT
 //=================================================
 
-const URL_WEB_APP = "https://script.google.com/macros/s/AKfycbyC091hyxnJ0UE6RIV-YKPnRRfSjO-GPCFnmnB9h9mwn9M7l1Kb8OgJCAY1M1AUvF0N2A/exec";
+const URL_WEB_APP = "https://script.google.com/macros/s/AKfycbyJ-p2dOCMcHRxo2vsRXLRu4z0_xJ20mleyt0vyzcoBJgA_ENZ7EbkqpcYRGaLVIHJshQ/exec";
 
 
 //=================================================
