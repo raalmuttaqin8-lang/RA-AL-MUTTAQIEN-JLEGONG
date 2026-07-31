@@ -14,6 +14,8 @@ const guru = [
 {username:"darwati",password:"12345",nama:"darwati"},
 {username:"wiyah",password:"12345",nama:"sumarti"},
 
+];
+
 
 
 //=================================================
