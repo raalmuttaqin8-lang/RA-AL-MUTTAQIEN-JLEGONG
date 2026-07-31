@@ -11,11 +11,10 @@ const URL_WEB_APP = "https://script.google.com/macros/s/AKfycbyJ-p2dOCMcHRxo2vsR
 
 const guru = [
 
-{username:"darwati",password:"12345",nama:"darwati"},
-{username:"wiyah",password:"12345",nama:"sumarti"},
+{username:"darwati",password:"12345",nama:"DARWATI"},
+{username:"wiyah",password:"12345",nama:"SUMARTI"},
 
 ];
-
 
 
 //=================================================
